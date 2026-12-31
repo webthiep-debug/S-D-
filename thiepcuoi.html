@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Thiệp cưới Hải Sen &amp; Tiến Dũng</title>
+    <meta property="og:title" content="Thiệp cưới Hải Sen &amp; Tiến Dũng">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;1,500&family=Be+Vietnam+Pro:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="thiepcuoi.css">
+ 
+</head>
+
+<body>
+    <div id="cover" class="red">
+        <div class="door l"></div>
+        <div class="door r"></div>
+        <div class="card">
+            <div class="hy">囍</div>
+            <p>Trân trọng kính mời</p>
+            <p class="serif guest" style="font-size:28px">Quý Khách</p>
+            <h1>Hải Sen<br>&amp; Tiến Dũng</h1>
+            <button id="openBtn">Mở thiệp</button>
+        </div>
+    </div>
+
+    <nav><a href="#lich">Lịch</a><a href="#rsvpBox">Tham dự</a><a href="#mung">Mừng cưới</a></nav>
+    <header>
+        <div class="env" id="env" title="Chạm để mở lại">
+            <div class="back"></div>
+            <div class="pic" id="pic"></div>
+            <div class="flap"></div>
+            <div class="pocket"></div>
+            <div class="seal">囍</div>
+        </div>
+        <p>Lễ Vu Quy và tiệc cưới nhà gái</p>
+        <h1>Hải Sen<br>&amp; Tiến Dũng</h1>
+        <p class="date serif">14.01.2027</p>
+        <p><i>Thứ Năm, ngày 7 tháng Chạp năm Bính Ngọ</i></p>
+        <p><i>(Tức ngày 07 tháng 12 âm lịch)</i></p>
+        <p id="count" class="serif" style="font-size:22px;margin-top:14px"></p>
+    </header>
+
+    <section class="panel">
+        <h2>Thông tin lễ cưới</h2>
+        <p style="margin-bottom:20px">Kính mời <strong class="guest">Quý Khách</strong> đến chung vui cùng gia đình
+            chúng tôi.</p>
+        <div class="two">
+            <div>
+                <h2>Nhà gái</h2>Ông La Văn Mùi<br>Bà Sầm Thị Sản
+            </div>
+            <div>
+                <h2>Nhà trai</h2>Ông Trần Ngọc Bàn<br>Bà Trần Thu Cao
+            </div>
+        </div>
+    </section>
+
+    <section id="albumBox">
+        <h2>Album ảnh</h2>
+        <div class="album" id="album"></div>
+    </section>
+
+    <section class="panel">
+        <h2>Thông tin tiệc cưới</h2>
+        <p>Thứ Năm, vào lúc 17:00</p>
+        <p class="date serif">14.01.2027</p>
+        <p>Tháng 1 / 2027</p>
+        <div class="cal" id="cal"></div>
+    </section>
+
+    <section>
+        <h2>Tiệc cưới tổ chức tại</h2>
+        <p>T.Dũng Giao (cũ) X.Phú Lương T.Tuyên Quang</p>
+        <iframe title="Bản đồ" loading="lazy" src="https://google.com/maps?q=Yen+Phu,+Phu+Luong,+Son+Duong,+Tuyen+Quang&output=embed
+"></iframe>
+        <br><br>
+        <a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/8Bv85GC8jJ5A1ASn9">Chỉ đường</a>
+    </section>
+
+
+    <section>
+        <h2>Trang phục gợi ý</h2>
+        <span class="sw" style="background:#fff8f4"></span><span class="sw" style="background:#e8d3a8"></span><span
+            class="sw" style="background:#d9a5a0"></span><span class="sw" style="background:#5a3b32"></span>
+        <p>Trắng kem, champagne, hồng đất, nâu trầm</p>
+    </section>
+
+    <section id="rsvpBox">
+        <h2>Xác nhận tham dự</h2>
+        <form id="rsvp">
+            <input name="name" placeholder="Họ và tên" required maxlength="80">
+            <select name="status">
+                <option>Tham dự</option>
+                <option>Không thể tham dự</option>
+            </select>
+            <select name="guests">
+                <option value="1">1 người</option>
+                <option value="2">2 người</option>
+                <option value="3">3 người</option>
+                <option value="4">4 người</option>
+            </select>
+            <textarea name="msg" rows="3" placeholder="Lời chúc gửi cô dâu chú rể" maxlength="400"></textarea>
+            <button>Gửi xác nhận</button>
+            <p id="status" role="status"></p>
+        </form>
+        <div id="wishes" style="display: none;"></div>
+
+    </section>
+
+    <section id="mung" class="red" style="max-width:none">
+        <h2 style="color:#ffe9c2">Hộp quà mừng</h2>
+        <div id="lixi"><button class="lixi">囍</button><button class="lixi">囍</button>
+            <p>Nhấn để mở</p>
+        </div>
+        <div class="two" id="gifts" hidden style="max-width:580px;margin:auto"></div>
+    </section>
+
+    <section id="admin" hidden>
+        <h2>Tạo link mời</h2>
+        <textarea id="names" rows="4" placeholder="Mỗi dòng một khách"></textarea>
+        <button id="gen">Tạo link</button>
+        <textarea id="links" rows="6" readonly></textarea>
+    </section>
+
+
+    <button id="auto">Tự cuộn</button>
+    <button id="music" hidden>Bật nhạc</button>
+    <audio id="audio" loop></audio>
+    <dialog id="zoom"><img alt="Ảnh cưới phóng to"><br><button id="prev">Trước</button><button
+            id="next">Sau</button><button id="close">Đóng</button></dialog>
+
+        <section>
+            <p class="serif" style="font-size:24px;margin-bottom:10px">Lời cảm ơn</p>
+            <p style="max-width:460px;margin:0 auto 14px;line-height:1.7">
+                <i>Sự hiện diện và lời chúc phúc của</i> <strong class="guest">Quý Khách</strong><i> chính là niềm vinh hạnh lớn nhất của
+                gia đình chúng tôi trong ngày trọng đại này.</i>
+            </p>
+            <p class="serif" style="font-size:22px"><i>Rất hân hạnh được đón tiếp!</i></p>
+            <p class="serif" style="font-size:20px;margin-top:12px;color:#8e2f3c">Hải Sen &amp; Tiến Dũng</p>
+        </section>
+
+    <script src="thiepcuoi.js"></script>
+
+
+</body>
+
+</html>
